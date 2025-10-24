@@ -1,4 +1,4 @@
 # RajeshRepo
 This is a test repository.
 <br>
-Author - Rajesh Reddy Thummala
+Author - Rajesh Reddy Thummala (InertFury)
